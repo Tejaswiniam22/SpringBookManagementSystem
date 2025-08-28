@@ -1,0 +1,11 @@
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\SpringBootApiApplication.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\service\UserService.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\controller\UserController.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\util\JwtUtil.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\dto\LoginRequest.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\dto\RegisterRequest.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\model\User.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\config\SecurityConfig.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\controller\AuthController.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\filter\JwtFilter.java
+C:\Users\tejas\Downloads\spring-boot-api\src\main\java\com\example\springapi\dto\AuthResponse.java
